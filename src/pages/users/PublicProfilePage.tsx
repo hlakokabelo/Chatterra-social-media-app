@@ -141,6 +141,10 @@ const PublicProfilePage = () => {
                               <FormatContent content={profile?.bio} />
 
               </div>
+             <div className="mt-4 text-center text-wrap text-zinc-300">
+                      {profile?.bio}
+
+              </div>
           </div>
         </div>
       </div>
