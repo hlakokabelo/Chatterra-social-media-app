@@ -137,10 +137,9 @@ const PublicProfilePage = () => {
 
             <p className="text-zinc-400">@{profile?.username}</p>
 
-            <div className="mt-4 text-center text-wrap text-zinc-300">
-                              <FormatContent content={profile?.bio} />
-
-            </div>
+             <div className="mt-4 text-center whitespace-pre-wrap break-words text-zinc-300">
+                <FormatContent content={profile?.bio} />
+             </div>
           </div>
         </div>
       </div>
